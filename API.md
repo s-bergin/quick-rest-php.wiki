@@ -115,4 +115,19 @@ post() takes the following parameters:
 ```php
 post(String $uri, Function $callback)
 ```
+
+## put()
+Allows the user to initialize a 'PUT' route. 
+
+put() takes the following parameters:
+```php
+put(String $uri, Function $callback)
+```
+## delete()
+Allows the user to initialize a 'DELETE' route. 
+
+delete() takes the following parameters:
+```php
+delete(String $uri, Function $callback)
+```
  
