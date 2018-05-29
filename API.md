@@ -95,20 +95,21 @@ Parameters are added to routes through the delimiters '{}':
 Where 'ID' becomes the parameter key. 
 
 # App
-## run()
+## Request Object Functionality
+### run()
 
 Handle the HTTP request.
 
 -returns a 404 if the requested route is not found. 
 
-## get()
+### get()
 Allows the user to initialize a 'GET' route. 
 
 get() takes the following parameters:
 ```php
 get(String $uri, Function $callback)
 ```
-## post()
+### post()
 Allows the user to initialize a 'POST' route. 
 
 post() takes the following parameters:
@@ -116,14 +117,14 @@ post() takes the following parameters:
 post(String $uri, Function $callback)
 ```
 
-## put()
+### put()
 Allows the user to initialize a 'PUT' route. 
 
 put() takes the following parameters:
 ```php
 put(String $uri, Function $callback)
 ```
-## delete()
+### delete()
 Allows the user to initialize a 'DELETE' route. 
 
 delete() takes the following parameters:
