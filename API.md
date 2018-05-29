@@ -32,7 +32,7 @@ $app->get("/home/{ID}", function($request, $response){
 });
 ```
 ### body
-'body' allows the user to access data in the body of a POST or PUT request.__
+'body' allows the user to access data in the body of a POST, PUT or DELETE request.__
 
 The client sends the following payload:
 ```json
