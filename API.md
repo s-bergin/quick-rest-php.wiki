@@ -66,11 +66,15 @@ $app->get("/home/{ID}", function($request, $response){
 # Routing 
 ## Declaring a route
 Routes should be a string which have the following pattern:
-*'/base-url'*
+```php
+'/base-url'
+```
 
 ## Adding route parameters
 Parameters are added to routes through the delimiters '{}':
-*'/base-url/{ID}'*
+```php
+'/base-url/{ID}'
+```
 Where 'ID' becomes the parameter key. 
 
 # App
@@ -84,5 +88,7 @@ Handle the HTTP request.
 Allows the user to initialize a 'GET' route. 
 
 get() takes the following parameters:
-*get(String $uri, Function $callback)*
+```php
+get(String $uri, Function $callback)
+```
  
