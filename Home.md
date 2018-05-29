@@ -1,3 +1,3 @@
 Welcome to the quick-rest-php wiki!
 
-API
+[API](https://github.com/s-bergin/quick-rest-php/wiki/API/)
