@@ -31,6 +31,23 @@ $app->get("/home/{ID}", function($request, $response){
     $accessedQuery = $request->query->Music;
 });
 ```
+### body
+'body' allows the user to access data in the body of a POST or PUT request.__
+
+The client sends the following payload:
+```json
+{
+    "address" : "My address line ..."
+}
+```
+
+You can now access the "address" property with: 
+
+```php
+$app->post("/home", function($request, $response){
+    $accessedValue = $request->body["address"];
+});
+```
 
 # Response
 
@@ -90,5 +107,12 @@ Allows the user to initialize a 'GET' route.
 get() takes the following parameters:
 ```php
 get(String $uri, Function $callback)
+```
+## post()
+Allows the user to initialize a 'POST' route. 
+
+post() takes the following parameters:
+```php
+post(String $uri, Function $callback)
 ```
  
