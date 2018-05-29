@@ -63,3 +63,26 @@ $app->get("/home/{ID}", function($request, $response){
     $response->statusCode(200)->json("Hello, world!");
 });
 ```
+# Routing 
+## Declaring a route
+Routes should be a string which have the following pattern:
+*'/base-url'*
+
+## Adding route parameters
+Parameters are added to routes through the delimiters '{}':
+*'/base-url/{ID}'*
+Where 'ID' becomes the parameter key. 
+
+# App
+## run()
+
+Handle the HTTP request.
+
+-returns a 404 if the requested route is not found. 
+
+## get()
+Allows the user to initialize a 'GET' route. 
+
+get() takes the following parameters:
+*get(String $uri, Function $callback)*
+ 
