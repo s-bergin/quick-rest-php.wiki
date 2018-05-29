@@ -32,3 +32,34 @@ $app->get("/home/{ID}", function($request, $response){
 });
 ```
 
+# Response
+
+## Request Object Functionality
+### statusCode()
+Allows the user to set the HTTP response status code:
+
+```php
+$app->get("/home/{ID}", function($request, $response){
+    $response->statusCode(201);
+});
+```
+
+statusCode() will return an instance of the $response object, which allows for fluent interface. 
+
+### json()
+Allows the user to send a json to the client:
+
+```php
+$app->get("/home/{ID}", function($request, $response){
+    $response->json("Hello, world!");
+});
+```
+
+**json() will automatically respond with the appropriate status code of the HTTP request method.** 
+However if you wish to respond with a custom status code you can use the following fluent interface:  
+
+```php
+$app->get("/home/{ID}", function($request, $response){
+    $response->statusCode(200)->json("Hello, world!");
+});
+```
